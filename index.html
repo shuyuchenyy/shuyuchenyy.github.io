@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>syc.xyz.ci</title>
+<meta name="description" content="shu 的小站">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: linear-gradient(160deg, #eef2ff 0%, #fdf4ff 55%, #ecfeff 100%);
+    color: #1e293b; padding: 24px;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: linear-gradient(160deg, #0f172a 0%, #1e1b4b 55%, #082f49 100%); color: #e2e8f0; }
+    .card { background: rgba(15, 23, 42, .55); border-color: rgba(148, 163, 184, .25); }
+    .sub { color: #94a3b8; }
+  }
+  .card {
+    max-width: 560px; width: 100%; text-align: center;
+    background: rgba(255, 255, 255, .65); border: 1px solid rgba(148, 163, 184, .35);
+    border-radius: 24px; padding: 56px 40px; backdrop-filter: blur(8px);
+    box-shadow: 0 20px 50px rgba(99, 102, 241, .15);
+  }
+  .dot {
+    width: 14px; height: 14px; border-radius: 50%; margin: 0 auto 24px;
+    background: linear-gradient(135deg, #818cf8, #e879f9);
+  }
+  h1 { margin: 0 0 12px; font-size: 2rem; letter-spacing: .02em; font-weight: 650; }
+  .sub { margin: 0; color: #64748b; line-height: 1.7; font-size: 1rem; }
+  .domain { margin-top: 28px; font-size: .85rem; letter-spacing: .18em; text-transform: uppercase; opacity: .55; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="dot" aria-hidden="true"></div>
+    <h1>你好，我是 shu</h1>
+    <p class="sub">这里是我的小站，正在慢慢长出来。</p>
+    <p class="domain">syc.xyz.ci</p>
+  </main>
+</body>
+</html>
